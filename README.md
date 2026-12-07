@@ -45,4 +45,4 @@ Health information is special personal information under POPIA, so the concept i
 - No real patient data is used. Any data in this repo is made up.
 - This is a student concept. It has not had a legal or security review.
 ## Author
-Makhosazana Mthembu, BSc IT (Security and Network Engineering), Eduvos. [https://zana-19.github.io/] | [LinkedIn link]
+Makhosazana Mthembu, BSc IT (Security and Network Engineering), Eduvos. [https://zana-19.github.io/] | [https://www.linkedin.com/in/makhosazana-mthembu-882abb321/]
